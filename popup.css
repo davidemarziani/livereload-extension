@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 340px;
+  margin: 0;
+  padding: 12px 14px 14px;
+  font: 13px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #1f2937;
+  background: #ffffff;
+}
+
+h1 {
+  font-size: 15px;
+  margin: 0 0 2px;
+}
+
+h2 {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #6b7280;
+  margin: 14px 0 6px;
+}
+
+.subtitle {
+  margin: 0 0 10px;
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.hint {
+  color: #9ca3af;
+  font-size: 11px;
+  margin: 4px 0 0;
+}
+
+.hint code {
+  background: #f3f4f6;
+  padding: 1px 4px;
+  border-radius: 3px;
+}
+
+#rules-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rule-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+
+.rule-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.rule-card__pattern {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.rule-card__meta {
+  font-size: 11px;
+  color: #6b7280;
+  margin-top: 4px;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+
+.status-dot--granted {
+  background: #22c55e;
+}
+
+.status-dot--needs-permission,
+.status-dot--no-folder {
+  background: #f59e0b;
+}
+
+.status-dot--error {
+  background: #ef4444;
+}
+
+.rule-card__actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 6px;
+  flex-wrap: wrap;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 11.5px;
+}
+
+button:hover {
+  background: #f3f4f6;
+}
+
+button.primary {
+  background: #111827;
+  color: #fff;
+  border-color: #111827;
+}
+
+button.primary:hover {
+  background: #1f2937;
+}
+
+button.danger {
+  color: #b91c1c;
+}
+
+.empty-state {
+  color: #9ca3af;
+  font-size: 12px;
+  padding: 10px 0;
+}
+
+#add-rule-form label {
+  display: block;
+  font-size: 11.5px;
+  color: #374151;
+  margin-bottom: 8px;
+}
+
+#add-rule-form input {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+  padding: 6px 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font: inherit;
+}
+
+#add-rule-btn {
+  width: 100%;
+  margin-top: 2px;
+  padding: 7px 8px;
+  background: #111827;
+  color: #fff;
+  border-color: #111827;
+}
+
+footer {
+  margin-top: 12px;
+  border-top: 1px solid #f3f4f6;
+  padding-top: 8px;
+}

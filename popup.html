@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Live Reload CSS &amp; JS</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Live Reload CSS &amp; JS</h1>
+      <p class="subtitle">Re-checks the CSS/JS the page loads and live-updates it whenever the server changes them.</p>
+    </header>
+
+    <section id="rules-list" aria-label="Configured rules"></section>
+
+    <section id="add-rule-form">
+      <h2>Add a site</h2>
+      <label for="pattern-input">
+        URL pattern
+        <input id="pattern-input" type="text" placeholder="*://localhost:3000/*" />
+      </label>
+      <label for="filter-input">
+        File path filter (optional)
+        <input id="filter-input" type="text" placeholder="e.g. /assets/  (default: same origin only)" />
+      </label>
+      <button id="add-rule-btn" type="button">Add</button>
+    </section>
+
+    <footer>
+      <p class="hint">Polls every second &middot; CSS updated on the fly &middot; JS re-executed without a reload &middot; rules apply immediately, even to tabs already open</p>
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
